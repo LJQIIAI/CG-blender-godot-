@@ -1,0 +1,7 @@
+# Godot 缓存
+**/.godot/
+# 导出产物
+**/build/
+# 系统文件
+Thumbs.db
+desktop.ini
